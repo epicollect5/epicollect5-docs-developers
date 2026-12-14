@@ -13,7 +13,8 @@ Only secure **HTTPS** requests are allowed.
 * 200 `OK` The request was successful.
 * 400 `Bad Request` The request could not be understood or was missing required parameters.
 * 404 `Not Found` The resource was not found.
-* 500 `Internal Server Error` Something unexpected happened
+* 429 `Too Many Requests` Indicates the client has sent too many requests in a given amount of time.
+* 500 `Internal Server Error` Something unexpected happened.
 
 ## Status Code Responses
 
